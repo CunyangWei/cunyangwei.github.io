@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student at the University of Maryland, College Park, advised by [Prof. Abhinav Bhatele](https://www.cs.umd.edu/~bhatele/) in the [Parallel Software and Systems Group (PSSG)](https://pssg.cs.umd.edu/). My current research focuses on parallel optimization for large-scale GNNs, performance variability, and collective communication.
+I am a Ph.D. student at the University of Maryland, College Park, advised by [Prof. Abhinav Bhatele](https://www.cs.umd.edu/~bhatele/) in the [Parallel Software and Systems Group (PSSG)](https://pssg.cs.umd.edu/). My current research focuses on MLSys, distributed training of GNNs, collective communication, performance variability, and GPU-accelerated scientific simulations.
 
 Prior to joining UMD, I completed my Master's degree at the Institute of Computing Technology (ICT), University of Chinese Academy of Sciences, Beijing, China, in 2023, where I was advised by Prof. Haipeng Jia. During my time at ICT, I focused on irregular matrix multiplication, resulting in first-author publications in TPDS, ICPP, and HPCC.
 

@@ -15,6 +15,10 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --query @*[abbr!=arXiv]* %}
+
+<h2 class="bibliography">preprints</h2>
+
+{% bibliography --group_by none --query @*[abbr=arXiv]* %}
 
 </div>

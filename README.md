@@ -18,7 +18,7 @@ bundle exec jekyll serve   # http://localhost:4000
 - Bio: `_pages/about.md` (profile photo: `assets/img/prof_pic.png`)
 - Publications: `_bibliography/papers.bib` (PDFs in `assets/pdf/`)
 - News: `_news/`
-- CV: `_data/cv.yml` and `_pages/cv.md` (PDF at `assets/pdf/CV_Cunyang_Wei.pdf`)
+- CV: `_data/cv.yml` and `_pages/cv.md` (PDF at `assets/pdf/CV_Cunyang_Wei_2027.pdf`)
 - Social links: `_data/socials.yml`
 
 ## Deployment

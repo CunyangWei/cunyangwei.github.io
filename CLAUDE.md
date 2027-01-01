@@ -21,7 +21,7 @@ owns only configuration and content. Do **not** add `_layouts/`, `_includes/`, o
   PDFs referenced by `pdf = {file.pdf}` live in `assets/pdf/`.
 - `_news/*.md` — short "news" items shown on the home page
 - `_data/cv.yml` + `_pages/cv.md` — CV page (RenderCV format); `cv_pdf` points to
-  `assets/pdf/CV_Cunyang_Wei.pdf`
+  `assets/pdf/CV_Cunyang_Wei_2027.pdf`
 - `_data/socials.yml` — email, Google Scholar, ORCID, LinkedIn, CV link
 - `_projects/`, `_posts/` — currently empty; Projects/Blog pages are placeholders
 

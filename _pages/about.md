@@ -14,7 +14,7 @@ profile:
     <p>College Park, MD, US</p>
     <p>cunyang [at] umd.edu</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # rendered at the end of this page instead, so that preprints can follow the selected papers
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -34,4 +34,18 @@ Prior to joining UMD, I completed my Master's degree at the Institute of Computi
 
 My research interests include high-performance computing, parallel algorithms, and optimizing AI workloads for modern hardware. I have been honored with awards such as the National Scholarship of China and Outstanding Graduate of Beijing.
 
-For additional details, please refer to my [full CV](/assets/pdf/CV_Cunyang_Wei.pdf).
+For additional details, please refer to my [full CV](/assets/pdf/CV_Cunyang_Wei_2027.pdf).
+
+<div style="clear: both"></div>
+
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a></h2>
+
+<div class="publications">
+{% bibliography --group_by none --query @*[selected=true]* %}
+</div>
+
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">preprints</a></h2>
+
+<div class="publications">
+{% bibliography --group_by none --query @*[abbr=arXiv]* %}
+</div>
